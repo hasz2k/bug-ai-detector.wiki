@@ -13,7 +13,7 @@ Oto aktualna mapa drogowa projektu **Bug AI Detector**.
 
 ---
 
-## 🟡 Phase 2: Live AI Integration (In Progress / W trakcie)
+## 🟡 Phase 2: Live AI Integration (Completed / Zakończone)
 - [x] Implementacja WebSocket API dla transmisji klatek w czasie rzeczywistym.
 - [x] Połączenie silnika detekcji YOLOv8 / OpenCV dla analizy obiektów w Unreal Engine / Unity.
 - [x] Autonomiczny agent Playwright dla aplikacji webowych.
