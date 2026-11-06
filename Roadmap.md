@@ -17,7 +17,7 @@ Oto aktualna mapa drogowa projektu **Bug AI Detector**.
 - [x] Implementacja WebSocket API dla transmisji klatek w czasie rzeczywistym.
 - [x] Połączenie silnika detekcji YOLOv8 / OpenCV dla analizy obiektów w Unreal Engine / Unity.
 - [x] Autonomiczny agent Playwright dla aplikacji webowych.
-- [ ] Generowanie plików `.video` i `.log` zautomatyzowanych testów.
+- [x] Generowanie plików `.video` i `.log` zautomatyzowanych testów.
 
 ---
 
