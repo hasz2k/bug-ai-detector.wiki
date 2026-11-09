@@ -22,6 +22,6 @@ Oto aktualna mapa drogowa projektu **Bug AI Detector**.
 ---
 
 ## 🔵 Phase 3: Enterprise Integrations (Planned / Planowane)
-- [ ] Natywne API do automatycznego dodawania zadań w Jira i Redmine.
-- [ ] Integracja z webhooks na Slack i Discord.
-- [ ] Eksport raportów wykonawczych do plików PDF i CSV.
+- [x] Natywne API do automatycznego dodawania zadań w Jira i Redmine.
+- [x] Integracja z webhooks na Slack i Discord.
+- [x] Eksport raportów wykonawczych do plików PDF i CSV.
